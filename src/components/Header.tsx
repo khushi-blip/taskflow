@@ -7,7 +7,7 @@ export function Header({ openCount, totalCount }: HeaderProps) {
   return (
     <header className="header">
       <div>
-        <p className="eyebrow">React 18 · Assignment 1</p>
+        <p className="eyebrow">React 18 · TypeScript</p>
         <h1>TaskFlow</h1>
         <p className="subtitle">Add a task, tick it off, keep the board moving.</p>
       </div>
