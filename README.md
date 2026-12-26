@@ -2,6 +2,8 @@
 
 A static task board built with Vite, TypeScript and React 18 (pinned).
 
+**Live demo:** https://khushi-blip.github.io/taskflow/
+
 ## Run it
 
 ```bash
