@@ -1,4 +1,4 @@
-# TaskFlow — Assignment 1 (React 18 Training, Session 1)
+# TaskFlow
 
 A static task board built with Vite, TypeScript and React 18 (pinned).
 
@@ -37,7 +37,7 @@ Other scripts: `npm run build` (type-check + production build), `npm run preview
    Also included: "Clear done", and the browser tab title shows the open count
    (a `useEffect` syncing with the outside world).
 
-## Concepts from Session 1 used here
+## Concepts used here
 
 - JSX rules: one root, curly braces, camelCase attributes, closed tags, capitalised components
 - Props flow down and are read-only; handlers travel down, data travels up via callbacks
